@@ -1,0 +1,16 @@
+version: "2"
+
+linters:
+  settings:
+    errcheck:
+      # Ignoring the error is idiomatic for these: deferred/cleanup Close calls
+      # (the CSV writer's real close error is checked explicitly in Scan) and
+      # console writes via fmt.Fprint*.
+      exclude-functions:
+        - (*os.File).Close
+        - fmt.Fprint
+        - fmt.Fprintln
+        - fmt.Fprintf
+        - golang.org/x/sys/windows.FindClose
+        - (*ntfsreport/internal/acl.Logger).Close
+        - (*ntfsreport/internal/acl.rotatingCSV).close
