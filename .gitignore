@@ -1,0 +1,30 @@
+# Build output
+ntfsreport.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage
+*.test
+*.out
+coverage.*
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Scan artifacts produced by running the tool
+*.csv
+*.log
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+
+# OS cruft
+Thumbs.db
+Desktop.ini
+.DS_Store
