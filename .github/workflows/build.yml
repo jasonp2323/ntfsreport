@@ -87,7 +87,7 @@ jobs:
       # Create the tag + release and attach the versioned binary. Push to main only.
       - name: Create release
         if: github.event_name == 'push'
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ steps.version.outputs.tag }}
           name: ${{ steps.version.outputs.tag }}
